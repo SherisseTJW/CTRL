@@ -1,0 +1,15 @@
+(ocamllex
+ (modules lexer))
+
+(menhir
+ (flags --dump --inspection --table) 	
+ (modules parser))
+
+(library
+  (name src)
+  (modes byte native)
+  (libraries num menhirLib str unix))
+
+(env
+ (dev
+  (flags :standard -w -27)))

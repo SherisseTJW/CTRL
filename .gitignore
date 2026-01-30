@@ -1,0 +1,7 @@
+/target
+/_build
+bin
+
+result*
+*.c
+*.s
